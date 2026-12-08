@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Nipun Theekshana
 
-<!--
-**nipuntheekshana20/nipuntheekshana20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻  Undergraduate Network Engineering | Networking | Linux | Cloud Computing
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an IT undergraduate interested in computer networking, system administration, and cloud technologies. I enjoy learning through practical projects and hands-on labs.
+
+---
+
+## 🚀 Technical Skills
+
+- 🌐 Networking: Cisco Packet Tracer, VLANs, OSPF, EIGRP, RIP, ACL
+- 🐧 Operating Systems: Linux, Rocky Linux, Windows Server
+- ☁️ Cloud Computing: AWS, EC2, VPC, IAM, S3
+- 🛠️ Tools: Git, GitHub, VirtualBox
+
+## 📚 Featured Projects
+
+- Cisco Network Design & Configuration
+- Network Routing and Switching Labs
+- Linux Server Administration
+- AWS Cloud Computing Practical Labs
+
+## 🎯 Current Focus
+
+- Advanced Networking
+- Linux System Administration
+- AWS Cloud Technologies
+- Practical IT Projects
+
+## 📫 Connect With Me
+
+- GitHub: [nipuntheekshana20](https://github.com/nipuntheekshana20)
+
+---
+
+⭐ Thanks for visiting my profile!
